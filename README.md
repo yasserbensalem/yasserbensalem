@@ -5,7 +5,7 @@
 
 I sit at the intersection of **embedded systems** and **telecommunications**: I like building things that run on a microcontroller *and* talk over a network.
 
-🔎 **Currently looking for:** a 6-month end-of-studies internship (PFE) in embedded software, IoT, or 5G/network testing, with a possible long-term position afterwards.
+🔎 **Currently looking for:** a 5-month end-of-studies internship (PFE) in embedded software, IoT, or 5G/network testing, with a possible long-term position afterwards.
 
 ---
 
